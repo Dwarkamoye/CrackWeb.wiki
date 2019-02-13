@@ -45,10 +45,10 @@ Achieved the above requirement and screenshot is provided for the same
                                                                  
 
 **Guest Activity**
-![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab3/documentation/Screen%20Shot%202018-02-28%20at%2011.25.02%20PM.png)
+
 
 **Order Details**
-![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab3/documentation/Screen%20Shot%202018-02-28%20at%2011.24.44%20PM.png)
+
 
 
 **Product Details**
