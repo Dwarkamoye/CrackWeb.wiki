@@ -1,0 +1,82 @@
+**Team member 1**
+> Name : Dwarakamoye Mohanty
+> Class Id : 16
+> Professor : Yung Yung Lee
+
+**Team member 2**
+> Name : Kruthika Basavankote
+> Class Id : 3
+> Professor : Yung Yung Lee
+
+**Team member 3**
+> Name : Sree Naga Sayana
+> Class Id : 23
+> Professor : Yung Yung Lee
+
+MyGithub
+
+This Repository is created for the fulfillment of course: CS-5590 Web/Mobile Programming tutorials
+
+**Task for Lab1:**                                                                                
+Multi-Page Responsive Website: Massive open online course (MOOC) web application
+1.	Create a MOOC web application which will render below details in different web pages
+•	User Account details (Logged in user, Guest user)
+•	Order details (Recent Orders, Old Orders)
+•	Products Details (e.g. Development, Business, IT & Software, Design etc.)
+•	Create individual pages for subcategories (e.g. All Design, Web Design, WordPress, CSS etc.)
+•	Include appropriate images for course details where ever required
+2.	Don’t restrict yourself to given description, you can enhance web application with the creativity. However, you must use all the elements that we have discussed in the class
+3.	Use appropriate CSS for styling. Make the pages and images responsive. (Check its responsiveness for different screen sizes.)
+
+
+**Requirement 1:**                                                                                                                                             
+To create Login and Registration activities and the application must have a sign up and login activities. Successful login must take the user to the application main activity:
+Achieved the above requirement and screenshot is provided for the same
+
+**Login Activity**        
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab3/documentation/Screen%20Shot%202018-02-28%20at%2011.24.15%20PM.png)                                                                      
+
+**Register Activity**
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab3/documentation/Screen%20Shot%202018-02-28%20at%2011.25.02%20PM.png)
+
+**Reset Password**
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab3/documentation/Screen%20Shot%202018-02-28%20at%2011.24.44%20PM.png)
+
+**Requirement 2:**                                                                                                                                                                        
+OAuth Login: As part of login activity implemented the OAuth 2.0 service provided by the Social Network Service provider. We have implemented Facebook login.
+
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab3/documentation/Screen%20Shot%202018-02-28%20at%2011.46.06%20PM.png)
+
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab3/documentation/Screen%20Shot%202018-03-01%20at%2012.09.34%20AM.png)
+
+**Requirement 3**                                                                    
+Used Google Watson Visual API and achieved camera and visual recognition activity.           
+Created a google watson key and used it for google visual API.           
+
+**API Key:** .         
+"f30628ac2249ccf0e3e7dde7e8755deb67aa330a"   
+
+
+**Requirement 4**                                                                    
+Storage: Used Firebase Real time storage services for storing the registered data of a user
+
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab3/documentation/Screen%20Shot%202018-02-28%20at%208.10.35%20PM.png) 
+
+**Requirement 5**                                                                    
+Features: Used camera (any of the smart phone hardware features)             
+ 
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab3/documentation/Screen%20Shot%202018-03-01%20at%2012.08.03%20AM.png)
+
+**Requirement 6**                                                                    
+User Interface: Designed UI with good UI practices and transitions between two activities.
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab3/documentation/Screen%20Shot%202018-03-04%20at%2011.36.39%20PM.png)
+
+**Responsibilities**                                                                                     
+Team member1: Worked on Requirements 1,3,4                                  
+Team member2: Worked on Requirements 2,5,6
+
+**References:**                                      
+https://www.youtube.com/watch?v=VFS-wfz9Nb4
+https://www.youtube.com/watch?v=VT9GjjlMHOo
+Creation of watson API : In class programming
+
