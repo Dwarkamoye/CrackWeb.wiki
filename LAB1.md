@@ -21,10 +21,6 @@
 > Professor : Yung Yung Lee
 
 
-MyGithub
-
-This Repository is created for the fulfillment of course: CS-5590 Web/Mobile Programming tutorials
-
 **Task for Lab1:**                                                                                
 Multi-Page Responsive Website: Massive open online course (MOOC) web application
 
