@@ -57,6 +57,12 @@ We have all provided all the required services in the services page where a user
 You can find all these services in the below provided screenshot
 ![](https://github.com/Dwarkamoye/CrackWeb/blob/master/Lab-Assignment-1/Lab1Pics/Services.png)
 
+We also have About Us ,below is attached screenshot
+![](https://github.com/Dwarkamoye/CrackWeb/blob/master/Lab-Assignment-1/Lab1Pics/Aboutus.png)
+
+We also have Contact ,below is attached screenshot
+![](https://github.com/Dwarkamoye/CrackWeb/blob/master/Lab-Assignment-1/Lab1Pics/ContactUs.png)
+
 All these services have got sub categories, so that the user can select whatever he/she require and can place the order. For each product the details are provided in detail
 
 * * **Development** and it's product details
@@ -108,7 +114,7 @@ Instruments and Vocals are the sub categories under Music section
 **Requirement 2:**                                                                                                                                                                        
 Also we made our web application responsive as well.
 
-![](https://github.com/Dwarkamoye/CrackWeb/blob/master/Lab-Assignment-1/Lab1Pics/pic-02.jpeg)
+![](https://github.com/Dwarkamoye/CrackWeb/blob/master/Lab-Assignment-1/Lab1Pics/pic-02.jpg)
 
 
 **References:**                           
