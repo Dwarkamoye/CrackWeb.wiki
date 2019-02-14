@@ -109,9 +109,9 @@ Instruments and Vocals are the sub categories under Music section
 **Requirement 2:**                                                                                                                                                                        
 
 Used appropriate CSS for styling. Make the pages and images responsive. (Check its responsiveness for different screen sizes.)
-
-
+![](https://github.com/Dwarkamoye/CrackWeb/blob/master/Lab-Assignment-1/Lab1Pics/Responsive.png)
 
 
 **References:**                                      
-
+https://www.w3schools.com/css/default.asp
+https://www.youtube.com/watch?v=HKuDR0fYtCY&ab_channel=DesignCourse
