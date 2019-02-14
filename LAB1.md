@@ -45,7 +45,6 @@ Guest logout:
 ![](https://github.com/Dwarkamoye/CrackWeb/blob/master/Lab-Assignment-1/Lab1Pics/Guest_LO.png)
 
 
-* Order details (Recent Orders, Old Orders)
 
 We have all provided all the required services in the services page where a user can find several options like
 1. Development
@@ -112,6 +111,9 @@ Also we made our web application responsive as well.
 ![](https://github.com/Dwarkamoye/CrackWeb/blob/master/Lab-Assignment-1/Lab1Pics/pic-02.jpeg)
 
 
-**References:**                                      
-https://www.w3schools.com/css/default.asp
-https://www.youtube.com/watch?v=HKuDR0fYtCY&ab_channel=DesignCourse
+**References:**                           
+•	https://getbootstrap.com/
+•	https://www.w3schools.com/
+•	https://developer.mozilla.org/en-US/
+•	https://jquery.com/
+
