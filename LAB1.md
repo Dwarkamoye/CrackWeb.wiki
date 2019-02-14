@@ -109,7 +109,7 @@ Instruments and Vocals are the sub categories under Music section
 **Requirement 2:**                                                                                                                                                                        
 Also we made our web application responsive as well.
 
-![](https://github.com/Dwarkamoye/CrackWeb/blob/master/Lab-Assignment-1/Lab1Pics/Responsive.png)
+![](https://github.com/Dwarkamoye/CrackWeb/blob/master/Lab-Assignment-1/Lab1Pics/pic-02.jpeg)
 
 
 **References:**                                      
