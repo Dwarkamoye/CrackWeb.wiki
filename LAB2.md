@@ -38,10 +38,10 @@ Game Screen:
 to create an application which will display the description about the notable entities(e.g. people,places, and things) that match certain criteria
 
 
-![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Lab2pics/Screen%20Shot%202019-03-06%20at%207.29.03%20PM.png)
+![](https://github.com/Dwarkamoye/CrackWeb/blob/master/Lab-Assignment-2/gk1.png)
 
 After entering the area of search and type, you would get the details of the entered value like below:
-![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Lab2pics/Screen%20Shot%202019-03-06%20at%207.29.14%20PM.png)
+![](https://github.com/Dwarkamoye/CrackWeb/blob/master/Lab-Assignment-2/gk2.png)
 
 
 **References:**                           
