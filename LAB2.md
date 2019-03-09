@@ -1,5 +1,5 @@
 **Team member 1**
-> Name : Dwarakamoye Mohanty
+> Name : Dwarkamoye Mohanty
 
 > Class Id : 16
 
