@@ -70,14 +70,11 @@ Once you select Go To option, this will navigate to wiki page like below:
 ![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/g2.jpeg)
 
 **References:**                           
-•	https://getbootstrap.com/
-
-•	https://www.w3schools.com/
-
 •	https://developer.mozilla.org/en-US/
+•	https://angular.io/
+•	https://getbootstrap.com/
+•	https://w3schools.com
+•	https://www.typescriptlang.org/
 
-•	https://jquery.com/
-
-•	https://nodejs.org/en/
 
 
