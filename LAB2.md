@@ -22,13 +22,15 @@
 
 
 # **Introduction:**
- 	Snake game: A traditional snake game was designed as a part of our lab2 assignment, this can be operated using the arrow buttons on your keyboard. This application is designed using Angular.
-Google Knowledge App: This application was designed to give information about the entities you want to search for, just like our google. This can be done by just entering your area of search and click on search option. 
+
+**Snake game:** A traditional snake game was designed as a part of our lab2 assignment, this can be operated using the arrow buttons on your keyboard. This application is designed using Angular.
+**Google Knowledge App:** This application was designed to give information about the entities you want to search for, just like our google. This can be done by just entering your area of search and click on search option. 
 
 
 
 # **Objectives:**
-      To Create a traditional snake game and Google knowledge application using Angular. The snake game should be played by using arrow options on your keyboard and also this should display the score. Google knowledge app should just work like google, so upon entering the area of search, this should return the information related to it.
+
+To Create a traditional snake game and Google knowledge application using Angular. The snake game should be played by using arrow options on your keyboard and also this should display the score. Google knowledge app should just work like google, so upon entering the area of search, this should return the information related to it.
 
 # **Workflow:**
 
