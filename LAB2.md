@@ -32,6 +32,7 @@
 
 We have accomplished the task and below are the screenshots of the features implemented.
 Game Screen:
+
 ![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/1.png)
 
 ![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/2.png)
@@ -41,19 +42,24 @@ Game Screen:
 ![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/4.png)
 
 
+
+
 **Requirement 2:**                                                                                                                                                                        
-to create an application which will display the description about the notable entities(e.g. people,places, and things) that match certain criteria
+To create an application which will display the description about the notable entities(e.g. people,places, and things) that match certain criteria
 
 
 ![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/g1.jpeg)
 
-![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/g2.jpeg)
+
+After entering the area of search and type, you would get the details of the entered value like below:
+
 
 ![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/g3.jpeg)
 
-After entering the area of search and type, you would get the details of the entered value like below:
-![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/gk2.png)
+Once you select any of the displayed options, this would navigate you to information page(example:wiki)
+of the selected one.
 
+![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/g2.jpeg)
 
 **References:**                           
 •	https://getbootstrap.com/
