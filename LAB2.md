@@ -33,11 +33,18 @@
 We have accomplished the task and below are the screenshots of the features implemented.
 Game Screen:
 
+This is how you are going to play the snake game by using arrow buttons:
+
+
 ![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/1.png)
 
 ![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/2.png)
 
 ![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/3.png)
+
+
+The score would be displayed at the top right corner of the application as displayed in the below screenshot:
+
 
 ![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/4.png)
 
