@@ -6,7 +6,7 @@
 > Professor : Yung Yung Lee
 
 **Team member 2**
-> Name : Kruthika Basavankote
+> Name : Kruthika Basvankote
 
 > Class Id : 3
 
