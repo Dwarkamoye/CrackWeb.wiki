@@ -50,23 +50,26 @@ Created Mobile applications should be having the following features:
 
 **MEAN Stack Application:** The below screenshots will give you a better understanding about how our Mean stack application works
 
-This is the login page of Mean Stack application
+This is the login page of our Mean Stack application
 
 ## **Login Page:**
 
-![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/1.PNG)
+![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/MS1.jpeg)
 
 ## **Home Page:**
 
-![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/1.PNG)
+Once you enter the username and password it takes you to the homepage where your profile details will be displayed like below:
+
+![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/MS2.jpeg)
+
+If an invalid details are entered:
+
+![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/MS3.jpeg)
 
 ## **Register Page:**
 
-![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/1.PNG)
+![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/MS4.jpeg)
 
-## **Logout Page:**
-
-![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/1.PNG)
 
 **Mobile Application**
 
