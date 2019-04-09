@@ -70,15 +70,27 @@ This is the login page of Mean Stack application
 
 **Mobile Application**
 
+This is how our application looks like:
+
+![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/g1.jpeg)
+
 ## **Login Page:**
 
 ![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/g1.jpeg)
 
-## **Register Page:**
+## **Signup Page:**
 
 ![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/g3.jpeg)
 
-## **Home Page:**
+## **Login using Facebook:**
+
+![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/g2.jpeg)
+
+![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/g2.jpeg)
+
+![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/g2.jpeg)
+
+## **Logging out from the application:**
 
 ![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/g2.jpeg)
 
