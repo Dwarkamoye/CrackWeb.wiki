@@ -64,11 +64,11 @@ Once you enter the username and password it takes you to the homepage where your
 
 If an invalid details are entered:
 
-![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/MS3.jpeg)
+![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/MS4.jpeg)
 
 ## **Register Page:**
 
-![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/MS4.jpeg)
+![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/MS3.jpeg)
 
 
 **Mobile Application**
