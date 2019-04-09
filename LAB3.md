@@ -95,7 +95,12 @@ User was given a privilege to login to the application by social network as well
 
 ## **Logging out from the application:**
 
+Once you login into the application, it is going to display your profile details on the home page
+
 ![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/7.PNG)
+
+This is how you can logout from the application:
+
 ![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/8.PNG)
 
 **References:**                           
