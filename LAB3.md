@@ -54,19 +54,19 @@ This is the login page of Mean Stack application
 
 ## **Login Page:**
 
-![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/1.png)
+![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/1.PNG)
 
 ## **Home Page:**
 
-![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/2.png)
+![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/1.PNG)
 
 ## **Register Page:**
 
-![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/3.png)
+![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/1.PNG)
 
 ## **Logout Page:**
 
-![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/4.png)
+![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/1.PNG)
 
 **Mobile Application**
 
@@ -108,8 +108,12 @@ This is how you can logout from the application:
 
 •	https://angular.io/
 
-•	https://getbootstrap.com/
+•	https://www.javaworld.com/article/3340234/tutorial-series-android-studio-for-beginners.html
 
-•	https://w3schools.com
+•	hhttps://thinkster.io/tutorials/mean-stack
 
-•	https://www.typescriptlang.org/
+•	https://developer.android.com/training/basics/firstapp
+
+**Conclusion:**
+
+Successfully developed mobile application and MEAN stack application having basic login and registration features and also implementation of all the mentioned features were accomplished.
