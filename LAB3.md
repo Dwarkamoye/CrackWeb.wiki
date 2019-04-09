@@ -72,27 +72,31 @@ This is the login page of Mean Stack application
 
 This is how our application looks like:
 
-![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/g1.jpeg)
+![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/1.PNG)
+
 
 ## **Login Page:**
 
-![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/g1.jpeg)
+![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/2.PNG)
 
 ## **Signup Page:**
 
-![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/g3.jpeg)
+![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/3.PNG)
 
 ## **Login using Facebook:**
+ 
+User was given a privilege to login to the application by social network as well, here we are using facebook login in order to login into the application:
 
-![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/g2.jpeg)
+![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/4.PNG)
 
-![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/g2.jpeg)
+![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/5.PNG)
 
-![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/g2.jpeg)
+![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/6.PNG)
 
 ## **Logging out from the application:**
 
-![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment_2/Documentation/g2.jpeg)
+![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/7.PNG)
+![](https://github.com/Dwarkamoye/CrackWeb/blob/Sree/Lab_Assignment3/Documentation/8.PNG)
 
 **References:**                           
 •	https://developer.mozilla.org/en-US/
